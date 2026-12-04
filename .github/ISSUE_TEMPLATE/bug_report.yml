@@ -1,0 +1,57 @@
+name: Bug report
+description: Something does not work as expected.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Never paste tokens, passwords, proxy credentials, `accounts.json`, `proxies.json` or `secret.key`.**
+        Remove them from logs before posting.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open Accounts
+        2. ...
+    validations:
+      required: true
+  - type: input
+    id: mod-version
+    attributes:
+      label: Mod version
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Minecraft, Fabric Loader and Fabric API versions
+      placeholder: 1.21.11, Loader 0.18.4, Fabric API 0.141.3
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options: [Windows, macOS, Linux, Other]
+    validations:
+      required: true
+  - type: dropdown
+    id: proxy
+    attributes:
+      label: Does the account use a proxy?
+      options: ['Yes', 'No']
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: Relevant part of `logs/latest.log` (lines starting with "Accounts:"), with any secrets removed.
+      render: text

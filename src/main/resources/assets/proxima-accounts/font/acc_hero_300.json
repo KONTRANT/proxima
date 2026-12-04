@@ -1,0 +1,15 @@
+{
+  "providers": [
+    {
+      "type": "ttf",
+      "file": "proxima-accounts:geist-semibold.ttf",
+      "size": 26.154,
+      "oversample": 3.0,
+      "shift": [
+        0,
+        0
+      ],
+      "skip": ""
+    }
+  ]
+}

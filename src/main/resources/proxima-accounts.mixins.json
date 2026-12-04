@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "package": "com.kontrant.proxima.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ConnectionProxyMixin",
+    "ConnectScreenProxyMixin",
+    "JoinMultiplayerScreenConfirmMixin",
+    "MinecraftSessionAccessor",
+    "ServerNameResolverProxyMixin",
+    "FontAccessor",
+    "FontManagerAccessor",
+    "MinecraftFontManagerAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
