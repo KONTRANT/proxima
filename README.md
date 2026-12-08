@@ -2,8 +2,8 @@
 
 Proxima is an in-game Minecraft account switcher with a fail-closed SOCKS5 proxy per account (client-side Fabric mod).
 
-[![CI](https://github.com/KONTRANTCXN/proxima/actions/workflows/ci.yml/badge.svg)](https://github.com/KONTRANTCXN/proxima/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/KONTRANTCXN/proxima)](https://github.com/KONTRANTCXN/proxima/releases/latest)
+[![CI](https://github.com/KONTRANT/proxima/actions/workflows/ci.yml/badge.svg)](https://github.com/KONTRANT/proxima/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/KONTRANT/proxima)](https://github.com/KONTRANT/proxima/releases/latest)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![Minecraft 1.21.11](https://img.shields.io/badge/Minecraft-1.21.11-62B47A)](https://minecraft.net)
 [![Fabric](https://img.shields.io/badge/loader-Fabric-DBD0B4)](https://fabricmc.net)
@@ -31,7 +31,7 @@ Requires Minecraft 1.21.11, Fabric Loader 0.18.1+, Fabric API and Java 21.
 
 ## Download
 
-Get the latest jar from [Releases](https://github.com/KONTRANTCXN/proxima/releases/latest).
+Get the latest jar from [Releases](https://github.com/KONTRANT/proxima/releases/latest).
 
 ## Screenshots
 
